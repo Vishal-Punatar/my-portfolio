@@ -316,30 +316,6 @@ button {
     gap: 72px;
 }
 
-.eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    margin: 0 0 26px;
-    padding: 8px 13px;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: var(--surface);
-    color: var(--muted);
-    font-size: 11px;
-    font-weight: 720;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-}
-
-.eyebrow span {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: #55d68b;
-    box-shadow: 0 0 0 5px rgba(85, 214, 139, 0.12);
-}
-
 h1,
 h2,
 h3,

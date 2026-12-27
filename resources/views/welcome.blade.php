@@ -49,7 +49,6 @@
         <section class="hero section" id="home">
             <div class="container hero-grid">
                 <div class="hero-copy reveal">
-                    <p class="eyebrow"><span></span> {{ config('portfolio.availability') }}</p>
                     <h1>Hi, I'm <span>{{ config('portfolio.name') }}</span></h1>
                     <p class="hero-role">{{ config('portfolio.role') }}</p>
                     <p class="hero-intro">{{ config('portfolio.summary') }}</p>

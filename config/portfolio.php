@@ -8,8 +8,7 @@ return [
     'phone' => '+91 97249 46760',
     'linkedin' => 'https://www.linkedin.com/in/vishal-punatar',
     'bio' => 'I am a Senior Backend Developer with three years of experience building and maintaining product-based software. My work includes PHP, Laravel, MySQL, RESTful APIs, third-party integrations, application operations, and production support.',
-    'summary' => 'I create reliable backend systems that help software products grow and perform well.',
-    'availability' => 'Senior Backend Developer · 3 years of experience',
+    'summary' => 'Senior Backend Developer with three years of experience creating reliable systems that help software products grow and perform well.',
     'skills' => [
         'PHP',
         'Laravel',
