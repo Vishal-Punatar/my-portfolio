@@ -1,0 +1,27 @@
+<?php
+
+namespace Tests\Feature;
+
+// use Illuminate\Foundation\Testing\RefreshDatabase;
+use Tests\TestCase;
+
+class ExampleTest extends TestCase
+{
+    public function test_the_application_returns_a_successful_response(): void
+    {
+        $response = $this->get('/');
+
+        $response
+            ->assertOk()
+            ->assertSee(config('portfolio.name'))
+            ->assertSee(config('portfolio.role'))
+            ->assertSee('ThinkChat')
+            ->assertSee('Serveravatar Cloud Technologies')
+            ->assertSee('images/vishal-profile.jpg')
+            ->assertSee('Get in touch')
+            ->assertSee('linkedin-icon')
+            ->assertSee('Selected')
+            ->assertSee('backend projects')
+            ->assertSee(config('portfolio.email'));
+    }
+}
