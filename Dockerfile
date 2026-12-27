@@ -1,10 +1,20 @@
 FROM php:8.3-apache
 
 RUN apt-get update && apt-get install -y 
-git unzip libzip-dev libpng-dev libonig-dev libxml2-dev 
-libsqlite3-dev sqlite3 curl nodejs npm 
+git 
+unzip 
+libzip-dev 
+libpng-dev 
+libonig-dev 
+libxml2-dev 
+libsqlite3-dev 
+sqlite3 
+curl 
+nodejs 
+npm 
 && docker-php-ext-install pdo pdo_sqlite mbstring zip bcmath gd 
-&& a2enmod rewrite headers
+&& a2enmod rewrite headers 
+&& rm -rf /var/lib/apt/lists/*
 
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
