@@ -36,7 +36,7 @@ COPY . .
 COPY --from=frontend /app/public/build ./public/build
 
 # Install Laravel dependencies
-RUN composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader -vvv
+RUN composer install --no-dev --no-scripts --no-interaction --prefer-dist --optimize-autoloader
 
 # Prepare Laravel directories and SQLite database
 RUN mkdir -p storage/framework/cache storage/framework/sessions storage/framework/views storage/logs bootstrap/cache database && touch database/database.sqlite && chown -R www-data:www-data storage bootstrap/cache database && chmod -R 775 storage bootstrap/cache database
@@ -50,4 +50,4 @@ ENV DB_DATABASE=/var/www/html/database/database.sqlite
 EXPOSE 80
 
 # Start Apache
-CMD ["apache2-foreground"]
+CMD ["sh", "-c", "php artisan package:discover --ansi && apache2-foreground"]
