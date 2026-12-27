@@ -13,7 +13,7 @@ RUN npm run build
 
 
 # Stage 2: Laravel application
-FROM php:8.3-apache
+FROM php:8.4-apache
 
 # Install system dependencies and PHP extensions
 RUN apt-get update && apt-get install -y git unzip libzip-dev libpng-dev libjpeg62-turbo-dev libfreetype6-dev libsqlite3-dev libonig-dev && docker-php-ext-configure gd --with-freetype --with-jpeg && docker-php-ext-install pdo pdo_sqlite mbstring zip bcmath gd opcache && a2enmod rewrite headers && rm -rf /var/lib/apt/lists/*
@@ -36,8 +36,7 @@ COPY . .
 COPY --from=frontend /app/public/build ./public/build
 
 # Install Laravel dependencies
-RUN composer validate --no-check-publish && composer install --no-dev --no-scripts --no-interaction --prefer-dist --optimize-autoloader --ignore-platform-reqs -vvv
-
+RUN composer install --no-dev --no-scripts --no-interaction --prefer-dist --optimize-autoloader
 # Prepare Laravel directories and SQLite database
 RUN mkdir -p storage/framework/cache storage/framework/sessions storage/framework/views storage/logs bootstrap/cache database && touch database/database.sqlite && chown -R www-data:www-data storage bootstrap/cache database && chmod -R 775 storage bootstrap/cache database
 
