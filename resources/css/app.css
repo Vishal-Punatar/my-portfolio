@@ -949,6 +949,7 @@ h2 em {
 
     .nav-wrap {
         min-height: 72px;
+        gap: 12px;
     }
 
     .menu-toggle {
@@ -977,7 +978,7 @@ h2 em {
 
     .primary-nav {
         position: absolute;
-        top: 72px;
+        top: calc(100% + 8px);
         right: 16px;
         left: 16px;
         display: none;
@@ -987,7 +988,7 @@ h2 em {
         padding: 26px;
         border: 1px solid var(--line);
         border-radius: 18px;
-        background: color-mix(in srgb, var(--bg-soft) 92%, transparent);
+        background: var(--bg-soft);
         box-shadow: var(--shadow);
         backdrop-filter: blur(18px);
     }
