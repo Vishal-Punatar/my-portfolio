@@ -55,7 +55,7 @@ return [
         [
             'title' => 'ThinkChat',
             'category' => 'AI chat application',
-            'description' => 'An AI chat application built with Laravel and React. It includes backend APIs, application logic, AI provider integrations through the Laravel AI SDK, and MySQL data management.',
+            'description' => 'Built with AI assistance, this Laravel and React AI chat application includes backend APIs, application logic, AI provider integrations through the Laravel AI SDK, and MySQL data management.',
             'tags' => ['Laravel 13', 'PHP 8.3', 'React', 'Inertia.js', 'TypeScript', 'MySQL'],
             'accent' => 'orange',
             'link' => 'https://github.com/Vishal-Punatar/itsLaravelAiAgent',
@@ -70,7 +70,7 @@ return [
         [
             'title' => 'ServerAvatar Desk',
             'category' => 'Team management platform',
-            'description' => 'A project and team management platform with task boards, real-time communication, role-based permissions, and HRMS features for attendance and leave management.',
+            'description' => 'Built with AI assistance, this project and team management platform includes task boards, real-time communication, role-based permissions, and HRMS features for attendance and leave management.',
             'tags' => ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express.js', 'SQLite'],
             'accent' => 'violet',
         ],
