@@ -17,6 +17,8 @@ class ExampleTest extends TestCase
             ->assertSee(config('portfolio.role'))
             ->assertSee(config('portfolio.summary'))
             ->assertDontSee('Senior Backend Developer · 3 years of experience')
+            ->assertDontSee('Built with Laravel and care.')
+            ->assertDontSee('Surat - 394405, Gujarat')
             ->assertSee('ThinkChat')
             ->assertSee('Serveravatar Cloud Technologies')
             ->assertSee('images/vishal-profile.jpg')

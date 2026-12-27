@@ -3,7 +3,6 @@
 return [
     'name' => 'Vishal Punatar',
     'role' => 'Senior Backend Developer',
-    'location' => 'Surat - 394405, Gujarat',
     'email' => 'vishalsp1000z@gmail.com',
     'phone' => '+91 97249 46760',
     'linkedin' => 'https://www.linkedin.com/in/vishal-punatar',

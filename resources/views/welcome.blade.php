@@ -69,8 +69,6 @@
 
             <div class="container hero-footer reveal">
                 <p>Scroll to explore</p>
-                <span></span>
-                <p>{{ config('portfolio.location') }}</p>
             </div>
         </section>
 
@@ -189,7 +187,6 @@
     <footer class="site-footer">
         <div class="container">
             <p>© <span data-year></span> {{ config('portfolio.name') }}</p>
-            <p>Built with Laravel and care.</p>
             <a href="#home">Back to top ↑</a>
         </div>
     </footer>
