@@ -36,7 +36,7 @@ COPY . .
 COPY --from=frontend /app/public/build ./public/build
 
 # Install Laravel dependencies
-RUN composer install --no-dev --no-scripts --no-interaction --prefer-dist --optimize-autoloader
+RUN composer validate --no-check-publish && composer install --no-dev --no-scripts --no-interaction --prefer-dist --optimize-autoloader --ignore-platform-reqs -vvv
 
 # Prepare Laravel directories and SQLite database
 RUN mkdir -p storage/framework/cache storage/framework/sessions storage/framework/views storage/logs bootstrap/cache database && touch database/database.sqlite && chown -R www-data:www-data storage bootstrap/cache database && chmod -R 775 storage bootstrap/cache database
